@@ -1,0 +1,348 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef2f7;
+}
+
+/* LOGIN WRAPPER */
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(20, 37, 63, 0.12);
+}
+
+/* BRAND PANEL */
+.login-brand {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 55px;
+    color: #ffffff;
+    background: linear-gradient(145deg, #101f38, #173d67);
+    overflow: hidden;
+}
+
+.login-brand::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+    right: -180px;
+    top: 120px;
+    box-shadow:
+        0 0 0 35px rgba(255, 255, 255, 0.025),
+        0 0 0 75px rgba(255, 255, 255, 0.02);
+}
+
+.brand-content,
+.brand-footer,
+.brand-logo {
+    position: relative;
+    z-index: 1;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.brand-logo i {
+    font-size: 32px;
+    color: #66b5ff;
+}
+
+.brand-content {
+    margin-top: 70px;
+}
+
+.brand-content .eyebrow {
+    color: #8ecbff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.brand-content h1 {
+    font-size: 39px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.brand-content p {
+    max-width: 390px;
+    color: #c4d2e3;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.brand-features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.brand-feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e2eaf4;
+    font-size: 14px;
+}
+
+.brand-feature i {
+    color: #69bcff;
+    font-size: 17px;
+}
+
+.brand-footer {
+    color: #aebfd2;
+    font-size: 12px;
+}
+
+/* LOGIN FORM */
+.login-form-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 370px;
+}
+
+.login-heading {
+    margin-bottom: 35px;
+}
+
+.login-heading h2 {
+    color: #172b46;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.login-heading p {
+    color: #8491a3;
+    font-size: 14px;
+}
+
+.form-label {
+    color: #34445b;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-control {
+    height: 49px;
+    border: 1px solid #dce3ec;
+    border-radius: 9px;
+    font-size: 14px;
+    padding: 12px 15px;
+}
+
+.form-control:focus {
+    border-color: #347fbd;
+    box-shadow: 0 0 0 3px rgba(52, 127, 189, 0.12);
+}
+
+.login-button {
+    height: 49px;
+    width: 100%;
+    border: none;
+    border-radius: 9px;
+    background: #174d7c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background: #103b63;
+}
+
+.login-note {
+    margin-top: 28px;
+    text-align: center;
+    color: #9aa5b3;
+    font-size: 12px;
+}
+
+/* RESPONSIVE TABLET DAN HP */
+@media (max-width: 768px) {
+    body {
+        min-height: 100vh;
+        background: #ffffff;
+    }
+
+    .login-wrapper {
+        min-height: 100vh;
+        min-height: 100svh;
+        align-items: flex-start;
+        padding: 0;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 100%;
+        min-height: 0;
+        grid-template-columns: 1fr;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    /* BRAND PANEL */
+    .login-brand {
+        min-height: 0;
+        padding: 28px 25px 24px;
+        justify-content: flex-start;
+    }
+
+    .brand-logo {
+        font-size: 19px;
+        gap: 10px;
+    }
+
+    .brand-logo i {
+        font-size: 27px;
+    }
+
+    .brand-content {
+        margin-top: 30px;
+    }
+
+    .brand-content .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 12px;
+    }
+
+    .brand-content h1 {
+        font-size: 27px;
+        line-height: 1.2;
+        margin-bottom: 14px;
+    }
+
+    .brand-content p {
+        max-width: 100%;
+        font-size: 13px;
+        line-height: 1.65;
+        margin-bottom: 0;
+    }
+
+    .brand-features {
+        display: none;
+    }
+
+    .brand-footer {
+        margin-top: 25px;
+        font-size: 11px;
+    }
+
+    /* LOGIN FORM */
+    .login-form-area {
+        padding: 35px 25px 30px;
+        align-items: flex-start;
+    }
+
+    .login-form {
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .login-heading {
+        margin-bottom: 28px;
+    }
+
+    .login-heading h2 {
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+
+    .login-heading p {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 0;
+    }
+
+    .form-label {
+        font-size: 13px;
+    }
+
+    .form-control {
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .login-button {
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .login-note {
+        margin-top: 22px;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+}
+
+/* HP LAYAR KECIL */
+@media (max-width: 380px) {
+    .login-brand {
+        padding: 24px 22px 22px;
+    }
+
+    .brand-content {
+        margin-top: 25px;
+    }
+
+    .brand-content h1 {
+        font-size: 24px;
+    }
+
+    .brand-content p {
+        font-size: 12px;
+    }
+
+    .login-form-area {
+        padding: 30px 22px 25px;
+    }
+
+    .login-heading h2 {
+        font-size: 23px;
+    }
+}
