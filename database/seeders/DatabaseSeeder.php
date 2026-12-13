@@ -11,6 +11,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             ProductionGroupSeeder::class,
             DowntimeCategorySeeder::class,
+            UserSeeder::class,
         ]);
     }
 }
